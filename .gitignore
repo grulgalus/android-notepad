@@ -1,0 +1,9 @@
+.gradle/
+.gradle-dist/
+build/
+app/build/
+local.properties
+*.apk
+*.jks
+*.keystore
+app/src/main/assets/pyodide/
